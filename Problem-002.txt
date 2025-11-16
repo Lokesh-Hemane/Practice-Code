@@ -1,0 +1,170 @@
+// write a function that return count of negative number from array
+
+  function findNegative(arr){
+      let count =0;
+      for(let i=0;i<arr.length;i++){
+          if(arr[i]<0){
+              count++;
+          }
+      }
+      return count;
+  }
+
+let arr=[10,-2,-45,-89,-67,90,-56];
+
+let result=findNegative(arr);
+console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// write a function that return count of negative number from array
+
+  function findNegative(arr){
+      let count =0;
+      for(let i=0;i<arr.length;i++){
+          if(arr[i]<0){
+              count++;
+          }
+      }
+      return count;
+  }
+
+let arr=[10,-2,-45,-89,-67,90,-56];
+
+let result=findNegative(arr);
+console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
