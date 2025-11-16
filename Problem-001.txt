@@ -1,0 +1,36 @@
+// write a function that search for aa element in an array and return the index , if number is not found simpaly return the -1;
+      (=====Javascript====)
+function SearchElements(arr,x){
+    for(let i=0;i<arr.length;i++){
+        if(arr[i] == x){
+            return i;
+        }
+    }
+    return -1;
+}
+
+let arr=[10,30,4,65,4,90,39,89];
+
+let result = SearchElements(arr,100);
+
+console.log(result);
+
+(=========JAVA========)
+
+class Main {
+    public static int searchElement(int[] arr, int x){
+        int len=arr.length;
+        for(int i=0;i<len;i++){
+            if(arr[i]==x){
+                return i;
+            }
+        }
+        return -1;
+    }
+    public static void main(String[] args) {
+        System.out.println("Try programiz.pro");
+        int[] arr={10,27,34,7,90,87};
+        int result=searchElement(arr,70);
+        System.out.println(result);
+    }
+}
